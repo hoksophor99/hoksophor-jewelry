@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from "framer-motion";
 import Hero_img from '../../assets/images/Hero_img.png'
+import { Link } from "react-router-dom";
 
 
 const Hero = () => {
@@ -32,9 +33,9 @@ const Hero = () => {
     </p>
 
 
-    <a href='/stores' className="px-6 py-3 border border-black rounded-tr-[15px] rounded-bl-[15px] hover:bg-black hover:text-white transition-all duration-300 text-sm tracking-wide">
+    <Link to='/stores' className="px-6 py-3 border border-black rounded-tr-[15px] rounded-bl-[15px] hover:bg-black hover:text-white transition-all duration-300 text-sm tracking-wide">
     SHOP COLLECTION
-    </a>
+    </Link>
     </motion.div>
 
 

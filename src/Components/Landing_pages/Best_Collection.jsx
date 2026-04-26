@@ -1,5 +1,6 @@
 import React from 'react'
 import {collections} from '../../data/Project'
+import { Link } from "react-router-dom";
 
 
 
@@ -19,11 +20,11 @@ const Best_Collection = () => {
             luxury. Sleek lines, polished finishes, and contemporary silhouettes
             make each piece effortlessly wearable.
           </p>
-          <a 
-          href='/stores'
+          <Link 
+          to='/stores'
           className="mt-10 border w-40 rounded-tr-[15px] rounded-bl-[15px] border-gray-800 px-6 py-2 text-sm hover:bg-gray-800 hover:text-white transition-all duration-300">
             SHOP NOW
-          </a>
+          </Link>
         </div>
 
         {/* RIGHT COLLECTION CARDS */}
@@ -48,11 +49,11 @@ const Best_Collection = () => {
               </h3>
 
               {/* BUTTON */}
-              <a 
-              href='/stores'
+              <Link 
+              to='/stores'
               className="mt-3 rounded-tr-[15px] rounded-bl-[15px] bg-white px-5 py-2 text-xs hover:bg-gray-800 hover:text-white transition-all duration-300">
                 {item.btnText}
-              </a>
+              </Link>
             </div>
           ))}
         </div>

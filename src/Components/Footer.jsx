@@ -1,6 +1,7 @@
 import React from 'react'
 import { Facebook, Twitter, Instagram, Youtube } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 
 const fadeUp = {
@@ -22,10 +23,10 @@ const Footer = () => {
           transition={{ duration: 0.6 }}
           className="flex flex-wrap justify-center gap-8 text-sm tracking-wide mb-6"
         >
-          <a href="#" className="hover:opacity-80">Home</a>
-          <a href="#" className="hover:opacity-80">About</a>
-          <a href="#" className="hover:opacity-80">Store</a>
-          <a href="#" className="hover:opacity-80">Contact</a>
+          <Link to="/" className="hover:opacity-80">Home</Link>
+          <Link to="/about_us" className="hover:opacity-80">About</Link>
+          <Link to="/stores" className="hover:opacity-80">Store</Link>
+          <Link to="/contact" className="hover:opacity-80">Contact</Link>
         </motion.nav>
 
         {/* Social Icons */}

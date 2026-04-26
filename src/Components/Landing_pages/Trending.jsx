@@ -1,5 +1,6 @@
 import React from 'react'
 import {products} from '../../data/Project'
+import { Link } from "react-router-dom";
 
 
 
@@ -12,8 +13,8 @@ const Trending = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-15 px-6 md:px-16">
         {products.map((product) => (
-          <a
-          href='/store_category'
+          <Link
+          to='/store_category'
             key={product.id}
             className="group cursor-pointer text-center relative"
           >
@@ -41,7 +42,7 @@ const Trending = () => {
               )}
               <span className="text-red-500 font-semibold">{product.price}</span>
             </div>
-          </a>
+          </Link>
         ))}
       </div>
     </section>

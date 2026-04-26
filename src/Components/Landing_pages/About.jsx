@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from "framer-motion";
 import About_img from '../../assets/images/About.png';
+import { Link } from "react-router-dom";
 
 const About = () => {
   return (
@@ -66,8 +67,8 @@ const About = () => {
             who appreciate beauty in its finest form.
           </p>
 
-          <a
-            href='/about_us'
+          <Link
+            to='/about_us'
             className="
               border border-black 
               px-6 py-3 
@@ -80,7 +81,7 @@ const About = () => {
             "
           >
             MORE ABOUT ME
-          </a>
+          </Link>
         </div>
 
       </div>

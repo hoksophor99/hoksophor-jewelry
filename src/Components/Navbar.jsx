@@ -1,6 +1,7 @@
 import {useState} from 'react'
 import { motion } from "framer-motion";
 import { HiMenu, HiX } from "react-icons/hi";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
     const [open, setOpen] = useState(false);
@@ -21,16 +22,16 @@ const Navbar = () => {
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-10 text-[#4b3f33] font-medium tracking-wide">
-          <a href="/" className="hover:text-black transition">HOME</a>
-          <a href="/about_us" className="hover:text-black transition">ABOUT</a>
-          <a href="/stores" className="hover:text-black transition">STORES</a>
-          <a href="/contact" className="hover:text-black transition">CONTACT</a>
+          <Link to="/" className="hover:text-black transition">HOME</Link>
+          <Link to="/about_us" className="hover:text-black transition">ABOUT</Link>
+          <Link to="/stores" className="hover:text-black transition">STORES</Link>
+          <Link to="/contact" className="hover:text-black transition">CONTACT</Link>
         </div>
 
         {/* Booking Button */}
-        <a href='/booking' className="hidden md:block bg-[#4b3f33] text-white px-6 py-2 rounded-md hover:bg-black transition">
+        <Link to='/booking' className="hidden md:block bg-[#4b3f33] text-white px-6 py-2 rounded-md hover:bg-black transition">
           Booking
-        </a>
+        </Link>
 
         {/* Mobile Button */}
         <button
@@ -49,14 +50,14 @@ const Navbar = () => {
           className="md:hidden bg-white px-6 pb-4 shadow"
         >
           <div className="flex flex-col gap-4 text-[#4b3f33] font-medium tracking-wide">
-            <a href="/" className="hover:text-black transition">HOME</a>
-            <a href="/about_us" className="hover:text-black transition">ABOUT</a>
-            <a href="/stores" className="hover:text-black transition">STORES</a>
-            <a href="/contact" className="hover:text-black transition">CONTACT</a>
+            <Link to="/" className="hover:text-black transition">HOME</Link>
+            <Link to="/about_us" className="hover:text-black transition">ABOUT</Link>
+            <Link to="/stores" className="hover:text-black transition">STORES</Link>
+            <Link to="/contact" className="hover:text-black transition">CONTACT</Link>
 
-            <a href="/booking" className="bg-[#4b3f33] text-white px-4 py-2 rounded-md mt-2">
+            <Link to="/booking" className="bg-[#4b3f33] text-white px-4 py-2 rounded-md mt-2">
               Booking
-            </a>
+            </Link>
           </div>
         </motion.div>
       )}

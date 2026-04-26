@@ -1,9 +1,9 @@
 import React from 'react'
 import { motion } from "framer-motion";
 import {categories} from '../../data/Project'
+import { Link } from "react-router-dom";
 
-
-
+const MotionLink = motion(Link);
 
 const Popular = () => {
   return (
@@ -12,10 +12,10 @@ const Popular = () => {
         Popular Categories
       </h2>
 
-      <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 px-6">
+        <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-10 px-6">
         {categories.map((item) => (
-          <motion.a
-            href='/store_category'
+          <MotionLink
+            to='/store_category'
             key={item.id}
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -35,7 +35,7 @@ const Popular = () => {
             <p className="text-[#b58855] font-semibold underline mt-1">
               {item.price}
             </p>
-          </motion.a>
+          </MotionLink>
         ))}
       </div>
     </section>
